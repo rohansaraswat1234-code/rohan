@@ -4,7 +4,7 @@ pipeline {
     environment {
         IMAGE_NAME = 'gla-raja'
         DEPLOYMENT_NAME = 'gla-portal-deployment'
-        CONTAINER_NAME = 'gla-portal'
+        CONTAINER_NAME = 'gla-raja'
     }
 
     stages {
